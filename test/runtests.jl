@@ -21,4 +21,6 @@ end
     include("test_degenerate.jl")
     include("test_cluster.jl")
     include("test_bootstrap.jl")
+    include("test_api.jl")
+    include("test_methods.jl")
 end
