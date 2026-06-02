@@ -17,4 +17,8 @@ end
     include("test_families.jl")
     include("test_ps.jl")
     include("test_golden_late.jl")
+    include("test_golden_latt.jl")
+    include("test_degenerate.jl")
+    include("test_cluster.jl")
+    include("test_bootstrap.jl")
 end
