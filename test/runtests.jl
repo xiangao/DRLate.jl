@@ -16,4 +16,5 @@ end
 @testset "DRLate" begin
     include("test_families.jl")
     include("test_ps.jl")
+    include("test_golden_late.jl")
 end
