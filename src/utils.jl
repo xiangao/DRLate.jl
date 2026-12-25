@@ -30,6 +30,6 @@ end
 """
     compliance_interior()
 
-A trivial descriptor for interior compliance (both treatment models fit).
+I use this descriptor when I fit a treatment model for Z = 0 and another for Z = 1. We have interior compliance on both sides.
 """
 compliance_interior() = (degen0 = false, degen1 = false, d0 = NaN, d1 = NaN)
